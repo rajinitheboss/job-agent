@@ -1,0 +1,7 @@
+- ~3 years' experience as a Software Engineer (Example Corp). Computer science graduate, 2021.
+- Skills: Java, Spring Boot, microservices, Kafka, PostgreSQL, SQL, Docker, AWS, REST APIs, JavaScript.
+- Wants: mid-level (Software Engineer II / SDE-2 or equivalent) backend or full-stack roles. Junior roles ONLY if pay is at least the pay floor (stated, or credible evidence such as levels.fyi for that company and level).
+- Pay floor: {{PAY_FLOOR}} (for remote roles paid in another currency, convert at today's rate and state the rate you used).
+- Location: Example City preferred (search it first), then other cities in the same country, plus remote roles open to this country.
+- Work authorisation: only in this country. No visa or work permit anywhere else.
+- Experience fit: the posting's minimum years must be 4 or fewer.

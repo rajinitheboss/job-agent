@@ -1,0 +1,24 @@
+{
+  "_comment": "Example profile. Copy this folder to profile/ (git ignores it) and fill in your own details.",
+  "name": "Alex Example",
+  "email": "alex@example.com",
+  "phone": "+00 0000000000",
+  "linkedin": "linkedin.com/in/alex-example",
+  "letter_headline": "Software Engineer, Example Corp · Example City",
+
+  "home_city": "Example City",
+  "pay_floor": "₹30 LPA",
+
+  "summary_lead": "Software Engineer with ~3 years at Example Corp building {focus}. ",
+  "summary_tail": "Built and ran the order-events pipeline for an internal billing platform (Kafka, PostgreSQL, Docker).",
+
+  "note_intro": "I'm a Software Engineer at Example Corp (3 years) and I'd like to be considered for the {title} role.",
+  "note_body": "Recently I built the order-events pipeline for an internal billing platform. That lines up with what the role asks for: {top}.",
+
+  "referral_orgs": ["Example University", "Example Corp"],
+
+  "ok_numbers": ["3", "2021", "1", "2", "4", "5"],
+  "checks": [
+    {"pattern": "billing platform[^.]{0,80}kubernetes", "message": "says the billing platform ran on Kubernetes (it didn't)"}
+  ]
+}

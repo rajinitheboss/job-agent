@@ -1,0 +1,653 @@
+{
+ "_comment": "have=true: true for you, may be used as a resume keyword. have=false: reported as a gap, never added to a resume. Patterns are regexes matched against the posting's skills (case-insensitive).",
+ "group_order": [
+  "Languages",
+  "Backend",
+  "Cloud",
+  "Reliability",
+  "Fundamentals",
+  "Tools"
+ ],
+ "group_titles": {
+  "Languages": "Languages",
+  "Backend": "Backend &amp; Data",
+  "Cloud": "Cloud &amp; Infra",
+  "Reliability": "Reliability",
+  "Fundamentals": "Fundamentals",
+  "Tools": "Tools &amp; Other"
+ },
+ "generic": [
+  "Cloud platforms",
+  "RDBMS",
+  "Backend development",
+  "Full-stack",
+  "REST APIs"
+ ],
+ "skills": [
+  {
+   "group": "Languages",
+   "label": "Java",
+   "patterns": [
+    "\\bjava\\b(?!\\s*script)"
+   ],
+   "have": true
+  },
+  {
+   "group": "Languages",
+   "label": "C++",
+   "patterns": [
+    "c\\+\\+"
+   ],
+   "have": false
+  },
+  {
+   "group": "Languages",
+   "label": "SQL",
+   "patterns": [
+    "\\bsql\\b"
+   ],
+   "have": true
+  },
+  {
+   "group": "Languages",
+   "label": "JavaScript",
+   "patterns": [
+    "javascript",
+    "\\bjs\\b"
+   ],
+   "have": true
+  },
+  {
+   "group": "Backend",
+   "label": "Spring Boot",
+   "patterns": [
+    "spring"
+   ],
+   "have": true
+  },
+  {
+   "group": "Backend",
+   "label": "Microservices",
+   "patterns": [
+    "micro-?\\s?services?"
+   ],
+   "have": true
+  },
+  {
+   "group": "Backend",
+   "label": "REST APIs",
+   "patterns": [
+    "\\brest(ful)?\\b",
+    "api design",
+    "\\bapis?\\b",
+    "web services"
+   ],
+   "have": true
+  },
+  {
+   "group": "Backend",
+   "label": "Kafka",
+   "patterns": [
+    "kafka"
+   ],
+   "have": true
+  },
+  {
+   "group": "Backend",
+   "label": "Event-driven architecture",
+   "patterns": [
+    "event[- ]driven",
+    "\\bstreaming\\b",
+    "messaging",
+    "message (queue|broker)s?",
+    "pub/?sub",
+    "\\bqueues?\\b"
+   ],
+   "have": true
+  },
+  {
+   "group": "Backend",
+   "label": "Elasticsearch",
+   "patterns": [
+    "elastic\\s?search",
+    "\\bsearch (systems|infrastructure)\\b"
+   ],
+   "have": false
+  },
+  {
+   "group": "Backend",
+   "label": "PostgreSQL",
+   "patterns": [
+    "postgres"
+   ],
+   "have": true
+  },
+  {
+   "group": "Backend",
+   "label": "RDBMS",
+   "patterns": [
+    "\\brdbms\\b",
+    "relational",
+    "\\bdatabases?\\b"
+   ],
+   "have": true
+  },
+  {
+   "group": "Backend",
+   "label": "NoSQL (DocumentDB, MongoDB-compatible)",
+   "patterns": [
+    "no-?sql",
+    "document (db|store|database)",
+    "\\bmongo"
+   ],
+   "have": false
+  },
+  {
+   "group": "Backend",
+   "label": "ETL / data pipelines",
+   "patterns": [
+    "\\betl\\b",
+    "data pipelines?",
+    "data processing"
+   ],
+   "have": false
+  },
+  {
+   "group": "Backend",
+   "label": "Backend development",
+   "patterns": [
+    "back-?\\s?end",
+    "server-?side"
+   ],
+   "have": true
+  },
+  {
+   "group": "Cloud",
+   "label": "AWS",
+   "patterns": [
+    "\\baws\\b",
+    "amazon web services"
+   ],
+   "have": true
+  },
+  {
+   "group": "Cloud",
+   "label": "Amazon ECS",
+   "patterns": [
+    "\\becs\\b",
+    "elastic container service"
+   ],
+   "have": false
+  },
+  {
+   "group": "Cloud",
+   "label": "Amazon MSK",
+   "patterns": [
+    "\\bmsk\\b"
+   ],
+   "have": false
+  },
+  {
+   "group": "Cloud",
+   "label": "Amazon DocumentDB",
+   "patterns": [
+    "documentdb"
+   ],
+   "have": false
+  },
+  {
+   "group": "Cloud",
+   "label": "Infrastructure as Code (AWS CDK)",
+   "patterns": [
+    "\\bcdk\\b",
+    "infrastructure[- ]as[- ]code",
+    "\\biac\\b"
+   ],
+   "have": false
+  },
+  {
+   "group": "Cloud",
+   "label": "Docker",
+   "patterns": [
+    "docker",
+    "containeri[sz]",
+    "\\bcontainers?\\b"
+   ],
+   "have": true
+  },
+  {
+   "group": "Cloud",
+   "label": "Cloud migration",
+   "patterns": [
+    "migrat"
+   ],
+   "have": false
+  },
+  {
+   "group": "Cloud",
+   "label": "Cloud platforms",
+   "patterns": [
+    "\\bcloud\\b"
+   ],
+   "have": true
+  },
+  {
+   "group": "Reliability",
+   "label": "Distributed systems",
+   "patterns": [
+    "distributed"
+   ],
+   "have": true
+  },
+  {
+   "group": "Reliability",
+   "label": "Scalability & high availability",
+   "patterns": [
+    "scal(e|able|ability|ing)",
+    "high(ly)? availab",
+    "fault[- ]toleran",
+    "resilien",
+    "reliab",
+    "performance"
+   ],
+   "have": false
+  },
+  {
+   "group": "Reliability",
+   "label": "Disaster recovery / BCP",
+   "patterns": [
+    "disaster",
+    "\\bbcp\\b",
+    "business continuity",
+    "failover"
+   ],
+   "have": false
+  },
+  {
+   "group": "Reliability",
+   "label": "Monitoring, alerting & observability",
+   "patterns": [
+    "monitor",
+    "observab",
+    "alert",
+    "\\bmetrics\\b",
+    "dashboards?",
+    "telemetry"
+   ],
+   "have": true
+  },
+  {
+   "group": "Reliability",
+   "label": "SRE / production support",
+   "patterns": [
+    "\\bsre\\b",
+    "site reliability",
+    "on-?call",
+    "incident",
+    "production (support|issues|systems)"
+   ],
+   "have": false
+  },
+  {
+   "group": "Fundamentals",
+   "label": "Data structures & algorithms",
+   "patterns": [
+    "data structures?",
+    "algorithms?"
+   ],
+   "have": true
+  },
+  {
+   "group": "Fundamentals",
+   "label": "OOP & design patterns",
+   "patterns": [
+    "object[- ]oriented",
+    "\\boop\\b",
+    "\\booad\\b",
+    "design patterns?",
+    "\\bsolid\\b"
+   ],
+   "have": true
+  },
+  {
+   "group": "Fundamentals",
+   "label": "System design",
+   "patterns": [
+    "system design",
+    "software (design|architecture)",
+    "\\barchitect",
+    "low[- ]level design",
+    "high[- ]level design"
+   ],
+   "have": false
+  },
+  {
+   "group": "Tools",
+   "label": "Git",
+   "patterns": [
+    "\\bgit\\b",
+    "github",
+    "version control"
+   ],
+   "have": true
+  },
+  {
+   "group": "Tools",
+   "label": "Postman",
+   "patterns": [
+    "postman"
+   ],
+   "have": false
+  },
+  {
+   "group": "Tools",
+   "label": "React",
+   "patterns": [
+    "\\breact\\b",
+    "react\\.?js"
+   ],
+   "have": false
+  },
+  {
+   "group": "Tools",
+   "label": "Full-stack",
+   "patterns": [
+    "front-?\\s?end",
+    "full[- ]?stack",
+    "\\bui\\b"
+   ],
+   "have": false
+  },
+  {
+   "group": "Tools",
+   "label": "LLM prompt engineering",
+   "patterns": [
+    "\\bllms?\\b",
+    "prompt",
+    "gen(erative)?\\s?ai",
+    "\\bgenai\\b"
+   ],
+   "have": false
+  },
+  {
+   "group": "Other",
+   "label": "Kubernetes",
+   "patterns": [
+    "kubernetes",
+    "\\bk8s\\b",
+    "\\beks\\b"
+   ],
+   "have": false
+  },
+  {
+   "group": "Other",
+   "label": "Python",
+   "patterns": [
+    "python"
+   ],
+   "have": false
+  },
+  {
+   "group": "Other",
+   "label": "Go",
+   "patterns": [
+    "\\bgolang\\b",
+    "\\bgo\\b(?!-to| to)"
+   ],
+   "have": false
+  },
+  {
+   "group": "Other",
+   "label": "Kotlin",
+   "patterns": [
+    "kotlin"
+   ],
+   "have": false
+  },
+  {
+   "group": "Other",
+   "label": "Scala",
+   "patterns": [
+    "scala\\b"
+   ],
+   "have": false
+  },
+  {
+   "group": "Other",
+   "label": "TypeScript",
+   "patterns": [
+    "typescript"
+   ],
+   "have": false
+  },
+  {
+   "group": "Other",
+   "label": "Node.js",
+   "patterns": [
+    "node\\.?js",
+    "\\bnode\\b"
+   ],
+   "have": false
+  },
+  {
+   "group": "Other",
+   "label": "C# / .NET",
+   "patterns": [
+    "c#",
+    "\\.net\\b"
+   ],
+   "have": false
+  },
+  {
+   "group": "Other",
+   "label": "Ruby / Rails",
+   "patterns": [
+    "\\bruby\\b",
+    "rails"
+   ],
+   "have": false
+  },
+  {
+   "group": "Other",
+   "label": "Rust",
+   "patterns": [
+    "\\brust\\b"
+   ],
+   "have": false
+  },
+  {
+   "group": "Tools",
+   "label": "CI/CD",
+   "patterns": [
+    "ci\\s?/\\s?cd",
+    "continuous (integration|delivery|deployment)",
+    "jenkins",
+    "github actions",
+    "gitlab ci",
+    "spinnaker",
+    "argo"
+   ],
+   "have": false
+  },
+  {
+   "group": "Other",
+   "label": "Terraform",
+   "patterns": [
+    "terraform"
+   ],
+   "have": false
+  },
+  {
+   "group": "Other",
+   "label": "GCP",
+   "patterns": [
+    "\\bgcp\\b",
+    "google cloud"
+   ],
+   "have": false
+  },
+  {
+   "group": "Other",
+   "label": "Azure",
+   "patterns": [
+    "azure"
+   ],
+   "have": false
+  },
+  {
+   "group": "Other",
+   "label": "AWS Lambda / serverless",
+   "patterns": [
+    "lambda",
+    "serverless"
+   ],
+   "have": false
+  },
+  {
+   "group": "Other",
+   "label": "Redis",
+   "patterns": [
+    "redis"
+   ],
+   "have": false
+  },
+  {
+   "group": "Other",
+   "label": "Cassandra",
+   "patterns": [
+    "cassandra"
+   ],
+   "have": false
+  },
+  {
+   "group": "Other",
+   "label": "DynamoDB",
+   "patterns": [
+    "dynamo"
+   ],
+   "have": false
+  },
+  {
+   "group": "Other",
+   "label": "MySQL",
+   "patterns": [
+    "mysql"
+   ],
+   "have": false
+  },
+  {
+   "group": "Other",
+   "label": "GraphQL",
+   "patterns": [
+    "graphql"
+   ],
+   "have": false
+  },
+  {
+   "group": "Other",
+   "label": "gRPC",
+   "patterns": [
+    "grpc"
+   ],
+   "have": false
+  },
+  {
+   "group": "Tools",
+   "label": "Linux",
+   "patterns": [
+    "linux",
+    "unix"
+   ],
+   "have": true
+  },
+  {
+   "group": "Tools",
+   "label": "Unit testing (JUnit)",
+   "patterns": [
+    "unit test",
+    "junit",
+    "automated test",
+    "\\btesting\\b"
+   ],
+   "have": true
+  },
+  {
+   "group": "Other",
+   "label": "Test-driven development (TDD)",
+   "patterns": [
+    "\\btdd\\b",
+    "test[- ]driven"
+   ],
+   "have": false
+  },
+  {
+   "group": "Tools",
+   "label": "Agile",
+   "patterns": [
+    "agile",
+    "scrum"
+   ],
+   "have": false
+  },
+  {
+   "group": "Other",
+   "label": "Spark / Hadoop / big data",
+   "patterns": [
+    "spark",
+    "hadoop",
+    "big data",
+    "hive\\b"
+   ],
+   "have": false
+  },
+  {
+   "group": "Other",
+   "label": "Airflow / Flink",
+   "patterns": [
+    "airflow",
+    "flink"
+   ],
+   "have": false
+  },
+  {
+   "group": "Other",
+   "label": "Machine learning",
+   "patterns": [
+    "machine learning",
+    "\\bml\\b",
+    "deep learning"
+   ],
+   "have": false
+  },
+  {
+   "group": "Backend",
+   "label": "Hibernate / JPA",
+   "patterns": [
+    "hibernate",
+    "\\bjpa\\b",
+    "\\borm\\b"
+   ],
+   "have": false
+  },
+  {
+   "group": "Other",
+   "label": "Angular / Vue / Next.js",
+   "patterns": [
+    "angular",
+    "\\bvue",
+    "next\\.?js"
+   ],
+   "have": false
+  },
+  {
+   "group": "Other",
+   "label": "Mobile (Android / iOS)",
+   "patterns": [
+    "android",
+    "\\bios\\b",
+    "swift\\b"
+   ],
+   "have": false
+  }
+ ]
+}

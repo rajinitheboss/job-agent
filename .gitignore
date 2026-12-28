@@ -1,0 +1,18 @@
+# Your details and everything the agents find stay on your machine
+profile/
+raw/
+covers/
+cover_letters/
+resumes/
+emails/
+logs/
+jobs.json
+jobs.csv
+dropped.json
+seen.json
+known_urls.txt
+latest_run.json
+build.log
+index.html
+__pycache__/
+.DS_Store
